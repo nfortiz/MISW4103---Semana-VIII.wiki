@@ -1,0 +1,5 @@
+## Inventario pruebas manuales
+
+| Enlace |
+|--------|
+| |
