@@ -1,0 +1,5 @@
+## Estrategia de pruebas
+
+| Enlace |
+|--------|
+|  |
